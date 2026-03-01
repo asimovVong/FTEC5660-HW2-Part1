@@ -1,0 +1,16 @@
+# FTEC5660 HW2 Part 1 - CV Verification System
+# Python 3.10+
+
+# PDF parsing
+pypdf>=3.0.0
+
+# MCP client (SocialGraph)
+langchain-mcp-adapters>=0.1.0
+langchain-core>=0.2.0
+
+# Optional: better PDF-to-text (if available)
+# markitdown[pdf]>=0.0.1
+
+# Utilities
+python-dotenv>=1.0.0
+rich>=13.0.0

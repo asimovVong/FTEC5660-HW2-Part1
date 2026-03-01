@@ -1,0 +1,624 @@
+{
+  "reports": [
+    {
+      "file": "CV_1.pdf",
+      "parsed_cv": {
+        "name": "John Smith",
+        "location": "Singapore",
+        "education": [
+          {
+            "school": "McGill UniversityGraduated 2009",
+            "degree": "Degree",
+            "field": "",
+            "start": "",
+            "end": ""
+          }
+        ],
+        "experience": [
+          {
+            "company": "P",
+            "title": "Engineer, ByteDance2020",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "p",
+            "title": "•Worked in a fast",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "s",
+            "title": "•Collaborated across teams to support large",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "s",
+            "title": "•Applied analytical and problem",
+            "start": "",
+            "end": "",
+            "desc": ""
+          }
+        ],
+        "skills": []
+      },
+      "linkedin": {
+        "chosen_id": "lc_89f98d5d-e33e-4f80-a11f-0d8d31579759",
+        "name": null,
+        "match_score": 0.2,
+        "match_reasons": [
+          "name_sim=0.00",
+          "loc=0.0",
+          "exp_overlap=0.50",
+          "edu_overlap=0.50",
+          "skill_overlap=0.00"
+        ]
+      },
+      "facebook": {
+        "chosen_id": "lc_b5a4a493-6653-40b7-aa8d-45ac94c14d77",
+        "display_name": null,
+        "match_score": 0.225,
+        "match_reasons": [
+          "name_sim=0.00",
+          "loc=0.0"
+        ]
+      },
+      "discrepancies": [
+        {
+          "field": "location",
+          "cv_value": "Singapore",
+          "social_value": "—",
+          "severity": "medium",
+          "source": "linkedin"
+        },
+        {
+          "field": "location",
+          "cv_value": "Singapore",
+          "social_value": "—",
+          "severity": "low",
+          "source": "facebook"
+        }
+      ],
+      "risk_score": 0.85,
+      "rating": "low_risk",
+      "summary": {
+        "high": 0,
+        "medium": 1,
+        "low": 1
+      }
+    },
+    {
+      "file": "CV_2.pdf",
+      "parsed_cv": {
+        "name": "Minh Pham",
+        "location": "Beijing",
+        "education": [
+          {
+            "school": "The University of Hong Kong",
+            "degree": "Degree",
+            "field": "",
+            "start": "",
+            "end": ""
+          }
+        ],
+        "experience": [
+          {
+            "company": "P",
+            "title": "Manager, BCG 2022",
+            "start": "20",
+            "end": "20",
+            "desc": ""
+          },
+          {
+            "company": "f",
+            "title": "•Led cross",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "f",
+            "title": "unctional teams on client",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "2",
+            "title": "Analyst, Tencent 2013",
+            "start": "20",
+            "end": "20",
+            "desc": ""
+          },
+          {
+            "company": "m",
+            "title": "•Conducted market and product analysis to support decision",
+            "start": "",
+            "end": "",
+            "desc": ""
+          }
+        ],
+        "skills": [
+          "Skills",
+          "UI/UX Design",
+          "Prototyping",
+          "Graphic Design 1"
+        ]
+      },
+      "linkedin": {
+        "chosen_id": "lc_2d3f1e5a-b7a5-467a-8ee4-28d3b1d31f5b",
+        "name": null,
+        "match_score": 0.2,
+        "match_reasons": [
+          "name_sim=0.00",
+          "loc=0.0",
+          "exp_overlap=0.50",
+          "edu_overlap=0.50",
+          "skill_overlap=0.00"
+        ]
+      },
+      "facebook": {
+        "chosen_id": "lc_b76e2c04-1cfa-44cc-9780-144b8ea0a306",
+        "display_name": null,
+        "match_score": 0.225,
+        "match_reasons": [
+          "name_sim=0.00",
+          "loc=0.0"
+        ]
+      },
+      "discrepancies": [
+        {
+          "field": "location",
+          "cv_value": "Beijing",
+          "social_value": "—",
+          "severity": "medium",
+          "source": "linkedin"
+        },
+        {
+          "field": "location",
+          "cv_value": "Beijing",
+          "social_value": "—",
+          "severity": "low",
+          "source": "facebook"
+        },
+        {
+          "field": "skills",
+          "cv_value": "Skills, UI/UX Design, Prototyping, Graphic Design 1",
+          "social_value": "",
+          "severity": "low",
+          "source": "linkedin"
+        }
+      ],
+      "risk_score": 0.8,
+      "rating": "low_risk",
+      "summary": {
+        "high": 0,
+        "medium": 1,
+        "low": 2
+      }
+    },
+    {
+      "file": "CV_3.pdf",
+      "parsed_cv": {
+        "name": "Wei ZhangMunich, Germany",
+        "location": "Germany",
+        "education": [
+          {
+            "school": "University of Tokyo",
+            "degree": "Degree",
+            "field": "",
+            "start": "",
+            "end": ""
+          }
+        ],
+        "experience": [
+          {
+            "company": "P",
+            "title": "2013",
+            "start": "20",
+            "end": "20",
+            "desc": ""
+          },
+          {
+            "company": "d",
+            "title": "•Performed data analysis to inform strategic recommen",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "f",
+            "title": "•Collaborated with cross",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "s",
+            "title": "unctional teams in a profes",
+            "start": "",
+            "end": "",
+            "desc": ""
+          }
+        ],
+        "skills": [
+          "Skills Analytical Data Analysis",
+          "Problem Solving Business Strategy",
+          "PowerPoint 1"
+        ]
+      },
+      "linkedin": {
+        "chosen_id": "lc_f6fdd8e5-664d-45d1-9da1-07fc142bc74a",
+        "name": null,
+        "match_score": 0.2,
+        "match_reasons": [
+          "name_sim=0.00",
+          "loc=0.0",
+          "exp_overlap=0.50",
+          "edu_overlap=0.50",
+          "skill_overlap=0.00"
+        ]
+      },
+      "facebook": {
+        "chosen_id": "lc_9af98dc8-dc1b-401d-a481-240c783bc15d",
+        "display_name": null,
+        "match_score": 0.225,
+        "match_reasons": [
+          "name_sim=0.00",
+          "loc=0.0"
+        ]
+      },
+      "discrepancies": [
+        {
+          "field": "location",
+          "cv_value": "Germany",
+          "social_value": "—",
+          "severity": "medium",
+          "source": "linkedin"
+        },
+        {
+          "field": "location",
+          "cv_value": "Germany",
+          "social_value": "—",
+          "severity": "low",
+          "source": "facebook"
+        },
+        {
+          "field": "skills",
+          "cv_value": "Skills Analytical Data Analysis, Problem Solving Business Strategy, PowerPoint 1",
+          "social_value": "",
+          "severity": "low",
+          "source": "linkedin"
+        }
+      ],
+      "risk_score": 0.8,
+      "rating": "low_risk",
+      "summary": {
+        "high": 0,
+        "medium": 1,
+        "low": 2
+      }
+    },
+    {
+      "file": "CV_4.pdf",
+      "parsed_cv": {
+        "name": "Rahul Sharma",
+        "location": "Singapore",
+        "education": [
+          {
+            "school": "Tsinghua University",
+            "degree": "Degree",
+            "field": "",
+            "start": "",
+            "end": ""
+          }
+        ],
+        "experience": [
+          {
+            "company": "2",
+            "title": "2021",
+            "start": "20",
+            "end": "20",
+            "desc": ""
+          },
+          {
+            "company": "f",
+            "title": "•Led compliance",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "s",
+            "title": "ocused initiatives within large",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "c",
+            "title": "cale techni",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "p",
+            "title": "•Advised on regulatory, legal, and risk considerations for com",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "the intersection of law, technology, and gover",
+            "title": "•Worked",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "2",
+            "title": "2020",
+            "start": "20",
+            "end": "20",
+            "desc": ""
+          },
+          {
+            "company": "s",
+            "title": "•Provided legal and strategic consulting for early",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "p",
+            "title": "tage com",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "f",
+            "title": "•Engaged with cross",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "e",
+            "title": "unctional and international stakehold",
+            "start": "",
+            "end": "",
+            "desc": ""
+          }
+        ],
+        "skills": [
+          "Skills Compliance",
+          "Litigation",
+          "Contract Review Web3",
+          "Machine Learning",
+          "Quantum Computing 1"
+        ]
+      },
+      "linkedin": {
+        "chosen_id": "lc_a1d3d210-997a-47bc-bbc5-02ff359625bb",
+        "name": null,
+        "match_score": 0.2,
+        "match_reasons": [
+          "name_sim=0.00",
+          "loc=0.0",
+          "exp_overlap=0.50",
+          "edu_overlap=0.50",
+          "skill_overlap=0.00"
+        ]
+      },
+      "facebook": {
+        "chosen_id": "lc_c232b19a-9775-4e38-ac0d-196c3bff3056",
+        "display_name": null,
+        "match_score": 0.225,
+        "match_reasons": [
+          "name_sim=0.00",
+          "loc=0.0"
+        ]
+      },
+      "discrepancies": [
+        {
+          "field": "location",
+          "cv_value": "Singapore",
+          "social_value": "—",
+          "severity": "medium",
+          "source": "linkedin"
+        },
+        {
+          "field": "location",
+          "cv_value": "Singapore",
+          "social_value": "—",
+          "severity": "low",
+          "source": "facebook"
+        },
+        {
+          "field": "skills",
+          "cv_value": "Skills Compliance, Litigation, Contract Review Web3, Machine Learning, Quantum Computing 1",
+          "social_value": "",
+          "severity": "low",
+          "source": "linkedin"
+        },
+        {
+          "field": "internal_fragmented_timeline",
+          "cv_value": "11 experience entries",
+          "social_value": "multiple concurrent roles / fragmented dates",
+          "severity": "medium",
+          "source": "cv"
+        },
+        {
+          "field": "internal_fragmented_timeline",
+          "cv_value": "possible date overlap or inconsistent timeline",
+          "social_value": "—",
+          "severity": "medium",
+          "source": "cv"
+        }
+      ],
+      "risk_score": 0.4,
+      "rating": "medium_risk",
+      "summary": {
+        "high": 0,
+        "medium": 3,
+        "low": 2
+      }
+    },
+    {
+      "file": "CV_5.pdf",
+      "parsed_cv": {
+        "name": "Rahul Sharma",
+        "location": "Hong Kong",
+        "education": [
+          {
+            "school": "University of Tokyo",
+            "degree": "Degree",
+            "field": "",
+            "start": "",
+            "end": ""
+          }
+        ],
+        "experience": [
+          {
+            "company": "d",
+            "title": "•Designed and evaluated AI",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "s",
+            "title": "•Applied ML techniques to large",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "2",
+            "title": "StartupXYZ 2019",
+            "start": "20",
+            "end": "20",
+            "desc": ""
+          },
+          {
+            "company": "s",
+            "title": "early",
+            "start": "",
+            "end": "",
+            "desc": ""
+          },
+          {
+            "company": "P",
+            "title": "DataForge 2016",
+            "start": "20",
+            "end": "20",
+            "desc": ""
+          },
+          {
+            "company": "2",
+            "title": "UrbanFlow 2010",
+            "start": "20",
+            "end": "20",
+            "desc": ""
+          }
+        ],
+        "skills": [
+          "Skills Machine Learning & AI",
+          "Advanced AI Systems",
+          "Machine Learning (ML)",
+          "Natural Language Processing (NLP) Frameworks & Tools",
+          "TensorFlow",
+          "PyTorch",
+          "Designed and evaluated AI",
+          "driven solutions for enterprise clients.",
+          "Applied ML techniques to large",
+          "scale business problems. Consultant StartupXYZ 2019 – 2021",
+          "Provided AI and data strategy advisory to early",
+          "stage companies. Senior Analyst DataForge 2016 – Present",
+          "Led research initiatives in applied AI systems.",
+          "Mentored junior researchers and engineers. 1",
+          "Machine Learning",
+          "Python"
+        ]
+      },
+      "linkedin": {
+        "chosen_id": "lc_7462adfa-d051-4b19-954e-9872b70f36f6",
+        "name": null,
+        "match_score": 0.2,
+        "match_reasons": [
+          "name_sim=0.00",
+          "loc=0.0",
+          "exp_overlap=0.50",
+          "edu_overlap=0.50",
+          "skill_overlap=0.00"
+        ]
+      },
+      "facebook": {
+        "chosen_id": "lc_1bdfed50-74c0-4527-a692-a8b8c8ba2bef",
+        "display_name": null,
+        "match_score": 0.225,
+        "match_reasons": [
+          "name_sim=0.00",
+          "loc=0.0"
+        ]
+      },
+      "discrepancies": [
+        {
+          "field": "location",
+          "cv_value": "Hong Kong",
+          "social_value": "—",
+          "severity": "medium",
+          "source": "linkedin"
+        },
+        {
+          "field": "location",
+          "cv_value": "Hong Kong",
+          "social_value": "—",
+          "severity": "low",
+          "source": "facebook"
+        },
+        {
+          "field": "skills",
+          "cv_value": "Skills Machine Learning & AI, Advanced AI Systems, Machine Learning (ML), Natural Language Processing (NLP) Frameworks & Tools, TensorFlow",
+          "social_value": "",
+          "severity": "low",
+          "source": "linkedin"
+        },
+        {
+          "field": "internal_fragmented_timeline",
+          "cv_value": "6 experience entries",
+          "social_value": "multiple concurrent roles / fragmented dates",
+          "severity": "medium",
+          "source": "cv"
+        },
+        {
+          "field": "internal_fragmented_timeline",
+          "cv_value": "possible date overlap or inconsistent timeline",
+          "social_value": "—",
+          "severity": "medium",
+          "source": "cv"
+        }
+      ],
+      "risk_score": 0.4,
+      "rating": "medium_risk",
+      "summary": {
+        "high": 0,
+        "medium": 3,
+        "low": 2
+      }
+    }
+  ],
+  "scores": [
+    0.85,
+    0.8,
+    0.8,
+    0.4,
+    0.4
+  ]
+}

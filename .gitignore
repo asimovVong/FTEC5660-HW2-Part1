@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# IDE / OS
+.DS_Store
+.idea/
+*.swp
+*.swo
+
+# Optional: keep outputs for submission; uncomment to ignore large logs
+# outputs/run.log
+# outputs/report.json

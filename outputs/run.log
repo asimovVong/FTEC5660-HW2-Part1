@@ -1,0 +1,182 @@
+[
+  {
+    "step": "load_cv",
+    "file": "../CV/CV_1.pdf",
+    "timestamp": "2026-03-01T20:11:49.893793"
+  },
+  {
+    "step": "parsed",
+    "name": "John Smith",
+    "location": "Singapore"
+  },
+  {
+    "step": "linkedin_match",
+    "chosen_id": "lc_89f98d5d-e33e-4f80-a11f-0d8d31579759",
+    "match_score": 0.2,
+    "reasons": [
+      "name_sim=0.00",
+      "loc=0.0",
+      "exp_overlap=0.50",
+      "edu_overlap=0.50",
+      "skill_overlap=0.00"
+    ]
+  },
+  {
+    "step": "facebook_match",
+    "chosen_id": "lc_b5a4a493-6653-40b7-aa8d-45ac94c14d77",
+    "match_score": 0.225,
+    "reasons": [
+      "name_sim=0.00",
+      "loc=0.0"
+    ]
+  },
+  {
+    "step": "verify",
+    "discrepancy_count": 2,
+    "risk_score": 0.85
+  },
+  {
+    "step": "load_cv",
+    "file": "../CV/CV_2.pdf",
+    "timestamp": "2026-03-01T20:12:58.091474"
+  },
+  {
+    "step": "parsed",
+    "name": "Minh Pham",
+    "location": "Beijing"
+  },
+  {
+    "step": "linkedin_match",
+    "chosen_id": "lc_2d3f1e5a-b7a5-467a-8ee4-28d3b1d31f5b",
+    "match_score": 0.2,
+    "reasons": [
+      "name_sim=0.00",
+      "loc=0.0",
+      "exp_overlap=0.50",
+      "edu_overlap=0.50",
+      "skill_overlap=0.00"
+    ]
+  },
+  {
+    "step": "facebook_match",
+    "chosen_id": "lc_b76e2c04-1cfa-44cc-9780-144b8ea0a306",
+    "match_score": 0.225,
+    "reasons": [
+      "name_sim=0.00",
+      "loc=0.0"
+    ]
+  },
+  {
+    "step": "verify",
+    "discrepancy_count": 3,
+    "risk_score": 0.8
+  },
+  {
+    "step": "load_cv",
+    "file": "../CV/CV_3.pdf",
+    "timestamp": "2026-03-01T20:13:43.336668"
+  },
+  {
+    "step": "parsed",
+    "name": "Wei ZhangMunich, Germany",
+    "location": "Germany"
+  },
+  {
+    "step": "linkedin_match",
+    "chosen_id": "lc_f6fdd8e5-664d-45d1-9da1-07fc142bc74a",
+    "match_score": 0.2,
+    "reasons": [
+      "name_sim=0.00",
+      "loc=0.0",
+      "exp_overlap=0.50",
+      "edu_overlap=0.50",
+      "skill_overlap=0.00"
+    ]
+  },
+  {
+    "step": "facebook_match",
+    "chosen_id": "lc_9af98dc8-dc1b-401d-a481-240c783bc15d",
+    "match_score": 0.225,
+    "reasons": [
+      "name_sim=0.00",
+      "loc=0.0"
+    ]
+  },
+  {
+    "step": "verify",
+    "discrepancy_count": 3,
+    "risk_score": 0.8
+  },
+  {
+    "step": "load_cv",
+    "file": "../CV/CV_4.pdf",
+    "timestamp": "2026-03-01T20:14:40.671113"
+  },
+  {
+    "step": "parsed",
+    "name": "Rahul Sharma",
+    "location": "Singapore"
+  },
+  {
+    "step": "linkedin_match",
+    "chosen_id": "lc_a1d3d210-997a-47bc-bbc5-02ff359625bb",
+    "match_score": 0.2,
+    "reasons": [
+      "name_sim=0.00",
+      "loc=0.0",
+      "exp_overlap=0.50",
+      "edu_overlap=0.50",
+      "skill_overlap=0.00"
+    ]
+  },
+  {
+    "step": "facebook_match",
+    "chosen_id": "lc_c232b19a-9775-4e38-ac0d-196c3bff3056",
+    "match_score": 0.225,
+    "reasons": [
+      "name_sim=0.00",
+      "loc=0.0"
+    ]
+  },
+  {
+    "step": "verify",
+    "discrepancy_count": 5,
+    "risk_score": 0.4
+  },
+  {
+    "step": "load_cv",
+    "file": "../CV/CV_5.pdf",
+    "timestamp": "2026-03-01T20:15:27.976401"
+  },
+  {
+    "step": "parsed",
+    "name": "Rahul Sharma",
+    "location": "Hong Kong"
+  },
+  {
+    "step": "linkedin_match",
+    "chosen_id": "lc_7462adfa-d051-4b19-954e-9872b70f36f6",
+    "match_score": 0.2,
+    "reasons": [
+      "name_sim=0.00",
+      "loc=0.0",
+      "exp_overlap=0.50",
+      "edu_overlap=0.50",
+      "skill_overlap=0.00"
+    ]
+  },
+  {
+    "step": "facebook_match",
+    "chosen_id": "lc_1bdfed50-74c0-4527-a692-a8b8c8ba2bef",
+    "match_score": 0.225,
+    "reasons": [
+      "name_sim=0.00",
+      "loc=0.0"
+    ]
+  },
+  {
+    "step": "verify",
+    "discrepancy_count": 5,
+    "risk_score": 0.4
+  }
+]

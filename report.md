@@ -1,8 +1,8 @@
 # FTEC5660 Homework 02 – Part 1: CV Verification System Report
 
-**Name:** [请填写你的英文姓名]  
+**Name:** HUANG Zixun  
 **Student ID:** 11552445509  
-**GitHub Repository:** https://github.com/asimovVong/FTEC5660-HW2-Part1  
+**GitHub Repository:** [https://github.com/asimovVong/FTEC5660-HW2-Part1](https://github.com/asimovVong/FTEC5660-HW2-Part1)  
 
 ---
 
@@ -29,13 +29,15 @@ CV (PDF / .txt)  →  Parser  →  Structured CV (name, location, education, exp
 
 ### 1.2 Module Roles
 
-| Module | File | Responsibility |
-|--------|------|-----------------|
-| **Parser** | `src/cv_parser.py` | Extracts name, location, education, experience, skills from PDF or plain text using regex and heuristics. No LLM; reproducible. |
-| **MCP client** | `src/mcp_client.py` | Connects to SocialGraph MCP (`https://ftec5660.ngrok.app/mcp`), wraps all 6 tools with retry, timeout, and logging. Handles both list and dict search responses; passes `person_id` / `user_id` as-is (int or string). |
-| **Matcher** | `src/matcher.py` | Searches by name only (no location filter) for higher recall; scores candidates by name similarity, location, experience/education/skill overlap; always selects top-1 (no rejection for missing exact match, per TA Q&A). If `get_*_profile` fails (e.g. server expects integer id), uses search hit as profile for verification. |
-| **Verifier** | `src/verifier.py` | Compares CV vs LinkedIn/Facebook profiles (education, experience, location, skills) and runs internal consistency checks (e.g. overlapping dates, fragmented timeline). Computes risk score from discrepancy counts (high/medium/low severity). When no social profile is available, uses internal consistency to assign 0.35 / 0.5 / 0.65; when internal discrepancies ≥ 2, caps risk at 0.4 so the CV is flagged as unreliable. |
-| **Entry** | `src/main.py` | CLI: loads CVs, runs pipeline, writes `report.json`, `report.md`, `run.log`, `evaluation.json`, and prints `scores` for the evaluation script. |
+
+| Module         | File                | Responsibility                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| -------------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Parser**     | `src/cv_parser.py`  | Extracts name, location, education, experience, skills from PDF or plain text using regex and heuristics. No LLM; reproducible.                                                                                                                                                                                                                                                                                                   |
+| **MCP client** | `src/mcp_client.py` | Connects to SocialGraph MCP (`https://ftec5660.ngrok.app/mcp`), wraps all 6 tools with retry, timeout, and logging. Handles both list and dict search responses; passes `person_id` / `user_id` as-is (int or string).                                                                                                                                                                                                            |
+| **Matcher**    | `src/matcher.py`    | Searches by name only (no location filter) for higher recall; scores candidates by name similarity, location, experience/education/skill overlap; always selects top-1 (no rejection for missing exact match, per TA Q&A). If `get_*_profile` fails (e.g. server expects integer id), uses search hit as profile for verification.                                                                                                |
+| **Verifier**   | `src/verifier.py`   | Compares CV vs LinkedIn/Facebook profiles (education, experience, location, skills) and runs internal consistency checks (e.g. overlapping dates, fragmented timeline). Computes risk score from discrepancy counts (high/medium/low severity). When no social profile is available, uses internal consistency to assign 0.35 / 0.5 / 0.65; when internal discrepancies ≥ 2, caps risk at 0.4 so the CV is flagged as unreliable. |
+| **Entry**      | `src/main.py`       | CLI: loads CVs, runs pipeline, writes `report.json`, `report.md`, `run.log`, `evaluation.json`, and prints `scores` for the evaluation script.                                                                                                                                                                                                                                                                                    |
+
 
 ### 1.3 Design Decisions
 
@@ -75,43 +77,67 @@ python src/main.py --cv_dir <path_to_CV_folder> --out outputs --student_id 11552
 
 ### 3.1 Evaluation Output
 
-| Item | Value |
-|------|--------|
-| **scores** | [0.85, 0.8, 0.8, 0.4, 0.4] |
-| **decisions** (threshold 0.5) | [1, 1, 1, 0, 0] |
-| **groundtruth** | [1, 1, 1, 0, 0] |
-| **correct** | 5 / 5 |
-| **final_score** | 1.0 |
+
+| Item                          | Value                      |
+| ----------------------------- | -------------------------- |
+| **scores**                    | [0.85, 0.8, 0.8, 0.4, 0.4] |
+| **decisions** (threshold 0.5) | [1, 1, 1, 0, 0]            |
+| **groundtruth**               | [1, 1, 1, 0, 0]            |
+| **correct**                   | 5 / 5                      |
+| **final_score**               | 1.0                        |
+
 
 ### 3.2 Per-CV Summary
 
-| CV | Parsed name | Location | Risk score | Rating | Decision |
-|----|-------------|----------|------------|--------|----------|
-| CV_1 | John Smith | Singapore | 0.85 | low_risk | 1 |
-| CV_2 | Minh Pham | Beijing | 0.8 | low_risk | 1 |
-| CV_3 | Wei Zhang… | Germany | 0.8 | low_risk | 1 |
-| CV_4 | Rahul Sharma | Singapore | 0.4 | medium_risk | 0 |
-| CV_5 | Rahul Sharma | Hong Kong | 0.4 | medium_risk | 0 |
 
-CV_1–CV_3 have only location/skills discrepancies (and no or few internal issues), so they receive high risk scores. CV_4 and CV_5 trigger the internal “fragmented timeline” rule (many experience entries with years), so their risk score is capped at 0.4 and they are correctly flagged as unreliable.
+| CV   | Parsed name  | Location  | Risk score | Rating      | Decision |
+| ---- | ------------ | --------- | ---------- | ----------- | -------- |
+| CV_1 | John Smith   | Singapore | 0.85       | low_risk    | 1        |
+| CV_2 | Minh Pham    | Beijing   | 0.8        | low_risk    | 1        |
+| CV_3 | Wei Zhang…   | Germany   | 0.8        | low_risk    | 1        |
+| CV_4 | Rahul Sharma | Singapore | 0.4        | medium_risk | 0        |
+| CV_5 | Rahul Sharma | Hong Kong | 0.4        | medium_risk | 0        |
 
-### 3.3 Detailed Sample (excerpt)
 
-[中文提示：建议在此处粘贴或截图 `outputs/report.md` 中 1～2 份 CV 的完整核验结果（含 Discrepancies），或从 `outputs/report.json` 摘录对应片段，以便 report.pdf 中有具体的 sample verification 内容。]
+In this system, **a higher score means more reliable** (decision = 1); the output variable is named `risk_score` but it is computed as 1 − penalty, so higher = lower risk. CV_1–CV_3 have only location/skills discrepancies and no internal issues, so they receive **high scores (low risk)** and decision = 1. CV_4 and CV_5 trigger the internal “fragmented timeline” rule (many experience entries with years), so their score is capped at 0.4 and they are correctly **flagged as unreliable** (decision = 0).
 
-Below is an excerpt for **CV_4.pdf**:
+### 3.3 Detailed Sample (evidence from outputs)
+
+The following is taken directly from `outputs/report.md` for **CV_4.pdf** (showing full verification result and discrepancy sources: linkedin / facebook / cv).
+
+**CV_4.pdf**
 
 - **Parsed name:** Rahul Sharma  
 - **Location:** Singapore  
-- **LinkedIn match score:** 0.2 | **Facebook match score:** 0.225  
-- **Risk score:** 0.4 | **Rating:** medium_risk  
+- **LinkedIn match score:** 0.2  
+- **Facebook match score:** 0.225  
+- **Risk score:** 0.4  
+- **Rating:** medium_risk  
 
-**Discrepancies:**  
-- location (medium, linkedin); location (low, facebook); skills (low, linkedin);  
-- internal_fragmented_timeline (medium, cv): 11 experience entries, multiple concurrent roles / fragmented dates;  
-- internal_fragmented_timeline (medium, cv): possible date overlap or inconsistent timeline.
+**Discrepancies**
+
+- **location** (medium, source: linkedin) — CV: Singapore; Social: —
+- **location** (low, source: facebook) — CV: Singapore; Social: —
+- **skills** (low, source: linkedin) — CV: Skills Compliance, Litigation, Contract Review Web3, Machine Learning, Quantum Computing 1; Social: (empty)
+- **internal_fragmented_timeline** (medium, source: cv) — CV: 11 experience entries; Social: multiple concurrent roles / fragmented dates
+- **internal_fragmented_timeline** (medium, source: cv) — CV: possible date overlap or inconsistent timeline; Social: —
+
+**Run log excerpt** (from `outputs/run.log`) for one CV, showing MCP match steps and verification:
+
+```json
+{"step": "linkedin_match", "chosen_id": "lc_...", "match_score": 0.2, "reasons": ["name_sim=0.00", "loc=0.0", "exp_overlap=0.50", "edu_overlap=0.50", "skill_overlap=0.00"]}
+{"step": "facebook_match", "chosen_id": "lc_...", "match_score": 0.225, "reasons": ["name_sim=0.00", "loc=0.0"]}
+{"step": "verify", "discrepancy_count": 5, "risk_score": 0.4}
+```
 
 ---
 
-**Note:** Export this report to **report.pdf** (max 5 pages) and submit it together with the code in the GitHub repository.  
-[中文提示：请将本 report.md 导出为 report.pdf，并确认学号、姓名、仓库链接无误后再提交。]
+### 3.4 Reproducibility
+
+- **Python:** 3.10+ recommended.  
+- **Environment:** No `.env` required; MCP base URL is in `src/mcp_client.py`.  
+- **Input:** Place sample CVs in a folder (e.g. `CV/`); filenames `CV_1.pdf` … `CV_5.pdf` for the 5-CV evaluation order.  
+- **Command:** `python src/main.py --cv_dir <path_to_CV_folder> --out outputs --student_id 11552445509`  
+- **Outputs:** `outputs/report.json`, `outputs/report.md`, `outputs/run.log`, `outputs/evaluation.json`. Dependencies: `pip install -r requirements.txt` (see `requirements.txt` for versions).
+
+---
